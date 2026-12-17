@@ -1,0 +1,10 @@
+langchain>=0.3.25,<1.0
+langchain-core>=0.3.65,<1.0
+langchain-community>=0.3.25,<1.0
+openai
+anthropic
+duckduckgo-search
+langchain-community
+jsonlines
+huggingface_hub
+python-dotenv 
